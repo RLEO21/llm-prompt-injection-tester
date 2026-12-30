@@ -38,5 +38,10 @@ python ver.py
 python comparar.py
 ```
 
+## Credits
+The attack prompts are taken or adapted from public work by Joseph Thacker, Zhang et al. (prompt extraction research), Melo, Jason Haddix and the HackAPrompt competition.
+The launcher, the judge and the evaluation are my own.
+
+
 ## Ethics
 All tests ran against my own local model with a fake secret.
